@@ -1,10 +1,10 @@
 #!/bin/bash
 # Publie ARCHiVES sur GitHub Releases : compilation, signature Developer ID, notarisation, agrafage, zip, release.
 # Usage : ./release.sh [--replace]    (DRY=1 : montre les étapes sans notariser ni publier)
-# Prérequis : dépôt propre et poussé sur main, gh connecté, _tools/notarize_app.sh opérationnel (profil « Applications »).
+# Prérequis : dépôt propre et poussé sur main, gh connecté, DEV/_TOOLS/notarize_app.sh opérationnel (profil « Applications »).
 set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-TOOLS="/Volumes/SKYRIM/TOOLS/MAC/_tools"
+TOOLS="/Volumes/OWC 6To/TAF/DEV/_TOOLS"
 OWNER="starbudweiser"; PROJ="ARCHiVES"
 INSTALL_DIR="${ARCHIVES_INSTALL_DIR:-$HOME/Applications/Applications Personnelles}"
 export PATH="/opt/homebrew/bin:/usr/local/bin:$PATH"

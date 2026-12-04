@@ -1,5 +1,5 @@
 #!/bin/bash
-# Compile ARCHiVES, assemble ARCHiVES.app (7zz embarqué, icône, Services), signe (_tools/sign_app.sh) et installe
+# Compile ARCHiVES, assemble ARCHiVES.app (7zz embarqué, icône, Services), signe (DEV/_TOOLS/sign_app.sh) et installe
 # dans ~/Applications/Applications Personnelles. Usage : ./build_app.sh   (NO_TEST=1 : sans les tests)
 set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
@@ -31,8 +31,8 @@ write_strings en "Extract ARCHiVE" "Create an ARCHiVE" "Create a protected ARCHi
 write_strings it "Estrai ARCHiVE" "Crea un ARCHiVE" "Crea un ARCHiVE protetto…"
 write_strings es "Extraer ARCHiVE" "Crear un ARCHiVE" "Crear un ARCHiVE protegido…"
 
-SIGN_APP="$ROOT/../../../../SKYRIM/TOOLS/MAC/_tools/sign_app.sh"
-[ -x "$SIGN_APP" ] || SIGN_APP="/Volumes/SKYRIM/TOOLS/MAC/_tools/sign_app.sh"
+SIGN_APP="/Volumes/OWC 6To/TAF/DEV/_TOOLS/sign_app.sh"
+[ -x "$SIGN_APP" ] || SIGN_APP="/Volumes/OWC 6To/TAF/DEV/_TOOLS/sign_app.sh"
 if [ -x "$SIGN_APP" ]; then "$SIGN_APP" "$APP"; else echo "sign_app.sh absent : signature ad hoc"; codesign --force --deep --sign - "$APP"; fi
 
 echo "→ Installation : $INSTALL_DIR"
