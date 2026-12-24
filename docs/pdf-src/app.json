@@ -1,0 +1,15 @@
+{
+  "nom": "ARCHiVES",
+  "lettre": 4,
+  "accent": "#0f74a8",
+  "version": "1.0.3",
+  "date": ["24 décembre 2026", "December 24, 2026"],
+  "collection": "DESKTOP MAC TOOLKIT",
+  "auteurs": "Starbudweiser & Claude Code (Anthropic)",
+  "licence": "MIT",
+  "depot": "github.com/starbudweiser/ARCHiVES",
+  "icone": "../../assets/icon.png",
+  "img": "../img",
+  "sortie": "..",
+  "documents": ["presentation", "guide"]
+}
