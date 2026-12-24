@@ -18,6 +18,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate {
         UserDefaults.standard.register(defaults: ["autoUpdate": true])
         UpdateEngine.shared.configure(repo: "ARCHiVES", lang: { I18n.lang })
         UpdateEngine.shared.autoCheck = { UserDefaults.standard.bool(forKey: "autoUpdate") }
+        UpdateEngine.shared.autoInstall = { UserDefaults.standard.bool(forKey: "autoUpdate") }
+        UpdateEngine.shared.canInstall = { !JobCenter.shared.isBusy }   // jamais pendant une extraction ou une compression
         UpdateEngine.shared.start()
         JobCenter.shared.onIdle = { [weak self] in self?.maybeQuit() }
         // Lancé à la main (sans fichier ni Service) : on montre les réglages.
