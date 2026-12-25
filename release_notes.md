@@ -1,29 +1,29 @@
 <!-- notes:en -->
 ## English
 
-- Automatic updates refused to install the new version on Macs without Apple's developer tools. They now work on every Mac.
-- If the update fails from your current version, download this one once from the app's GitHub page. Later versions will install on their own.
-- The light theme uses Socle's sand colors.
+- “Install updates automatically” now really installs updates, while the app is in the background, without taking focus.
+- Dark theme: cream text colours, easier on the eyes.
+- Safer installation of updates.
 
 <!-- notes:fr -->
 ## Français
 
-- La mise à jour automatique refusait d'installer la nouvelle version sur les Mac sans les outils de développement d'Apple. Elle fonctionne maintenant sur tous les Mac.
-- Si la mise à jour échoue depuis votre version actuelle, téléchargez celle-ci une fois sur la page GitHub de l'appli. Les suivantes s'installeront seules.
-- Le thème clair prend les couleurs sable de Socle.
+- « Installer les mises à jour automatiquement » les installe réellement, quand l'appli est en arrière-plan, sans prendre le focus.
+- Thème sombre : textes couleur crème, plus reposants.
+- Installation des mises à jour plus sûre.
 
 <!-- notes:es -->
 ## Español
 
-- La actualización automática se negaba a instalar la nueva versión en los Mac sin las herramientas de desarrollo de Apple. Ahora funciona en todos los Mac.
-- Si la actualización falla desde tu versión actual, descarga esta una vez desde la página de GitHub de la app. Las siguientes se instalarán solas.
-- El tema claro usa los colores arena de Socle.
+- «Instalar las actualizaciones automáticamente» ahora las instala de verdad, con la app en segundo plano y sin robar el foco.
+- Tema oscuro: textos de color crema, más descansados.
+- Instalación de actualizaciones más segura.
 
 <!-- notes:it -->
 ## Italiano
 
-- L'aggiornamento automatico si rifiutava di installare la nuova versione sui Mac senza gli strumenti di sviluppo di Apple. Ora funziona su tutti i Mac.
-- Se l'aggiornamento non riesce dalla versione attuale, scarica questa una volta dalla pagina GitHub dell'app. Le successive si installeranno da sole.
-- Il tema chiaro usa i colori sabbia di Socle.
+- «Installa automaticamente gli aggiornamenti» ora li installa davvero, con l'app in background e senza rubare il focus.
+- Tema scuro: testi color crema, più riposanti.
+- Installazione degli aggiornamenti più sicura.
 
 <!-- notes:end -->
