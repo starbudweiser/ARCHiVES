@@ -105,8 +105,9 @@ d.add(title(("Réglages", "Settings"), ("Chaque option", "Each option")) +
 # 5
 d.chapter("5", ("Mises à jour et soutien", "Updates and support"))
 d.add(title(("Mises à jour", "Updates"), ("Rester à jour", "Staying up to date")) +
-      bullets([("Avec la case des mises à jour cochée, ARCHiVES cherche une nouvelle version sur GitHub au plus une fois par jour et vous la propose.",
-                "With the update box ticked, ARCHiVES looks for a new version on GitHub at most once a day and offers it to you."),
+      bullets([("Avec la case des mises à jour cochée, ARCHiVES cherche une nouvelle version sur GitHub au plus une fois par jour, l'installe et se relance. Si vous n'étiez pas sur l'appli, elle ne prend pas le focus.",
+                "With the update box ticked, ARCHiVES looks for a new version on GitHub at most once a day, installs it and relaunches. If you were not using the app, it does not take focus."),
+               ("Pendant une extraction ou une compression, rien n'est installé : la mise à jour vous est proposée.", "Nothing is installed during an extraction or a compression: the update is offered to you instead."),
                ("<b>RECHERCHER MAINTENANT</b> lance la recherche à la demande.", "<b>CHECK NOW</b> runs the search on demand."),
                ("La signature du téléchargement est vérifiée avant l'installation.", "The download's signature is checked before it is installed.")]) +
       identity("ARCHiVES · DESKTOP MAC TOOLKIT", "ARCHiVES · DESKTOP MAC TOOLKIT") +

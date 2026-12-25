@@ -66,7 +66,7 @@ Launch ARCHiVES without a file to open them.
 | Reveal in the Finder | Selects the extracted folder. Off by default. |
 | Default format | ZIP (default) or 7z. |
 | Compression level | None, Fast, Normal (default), Maximum. |
-| Updates | Box ticked: checks at most once a day, then offers to install. "CHECK NOW" runs a check on demand. |
+| Updates | Box ticked: checks at most once a day, then installs the new version and relaunches; if you were not using the app, it does not take focus. Nothing is installed during an extraction or a compression, and the update is offered to you instead. "CHECK NOW" runs a check on demand. |
 
 ## License and support
 

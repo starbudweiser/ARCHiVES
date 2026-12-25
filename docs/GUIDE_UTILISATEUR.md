@@ -66,7 +66,7 @@ Lancez ARCHiVES sans fichier pour les ouvrir.
 | Afficher dans le Finder | Sélectionne le dossier extrait. Décoché au départ. |
 | Format par défaut | ZIP (au départ) ou 7z. |
 | Niveau de compression | Aucune, Rapide, Normale (au départ), Maximale. |
-| Mises à jour | Case cochée : recherche au plus une fois par jour, puis proposition d'installer. « RECHERCHER MAINTENANT » lance la recherche à la demande. |
+| Mises à jour | Case cochée : recherche au plus une fois par jour, puis installation automatique et relance ; si vous n'étiez pas sur l'appli, elle ne prend pas le focus. Pendant une extraction ou une compression, rien n'est installé et la mise à jour vous est proposée. « RECHERCHER MAINTENANT » lance la recherche à la demande. |
 
 ## Licence et soutien
 
